@@ -45,15 +45,3 @@ BERT vs. sentence-transformer retrieval:
 ## Installation and usage
 
 Open notebooks in Jupyter and install their model-specific dependencies as needed.
-
-## Testing and benchmarks
-
-The notebooks provide individual retrieval experiments; no unified automated benchmark or reproduced performance claim is established.
-
-## Limitations
-
-No end-to-end production RAG service is included.
-
-## License
-
-No explicit license file is present.
