@@ -7,7 +7,7 @@ Notebook implementations covering embedding retrieval, query expansion, cross-en
 - Developed embedding-based retrieval and query expansion workflows.
 - Implemented cross-encoder reranking and analyzed vector search failure cases.
 
-## Architecture / workflow
+## Workflow
 
 ```mermaid
 flowchart LR
@@ -18,9 +18,9 @@ flowchart LR
     E --> F[Ranked evidence]
 ```
 
-Combined workflow of the individual retrieval notebooks.
+The individual notebooks implement the retrieval stages shown above.
 
-## Advantages and trade-offs
+## Retrieval design
 
 Reranking can improve ordering at additional inference cost. Expansion may improve recall but can introduce irrelevant terms. Evaluate retrieval quality before adding response generation.
 
@@ -32,8 +32,6 @@ Reranking can improve ordering at additional inference cost. Expansion may impro
 | `Query_Expansion.ipynb` | Query expansion |
 | `Cross_Encoder_Reranking.ipynb` | Cross-encoder reranking |
 | `Vector_Search_Fails.ipynb` | Vector search failure cases |
-
-Retrieval is evaluated separately from response generation.
 
 ## Embedding retrieval
 
